@@ -1,0 +1,21 @@
+{
+  "name": "language-translation-tool",
+  "version": "1.0.0",
+  "description": "A simple language translation tool using MyMemory API",
+  "main": "script.js",
+  "scripts": {
+    "start": "live-server --port=3000",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "translation",
+    "language",
+    "api",
+    "javascript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
